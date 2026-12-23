@@ -78,10 +78,14 @@ docker compose logs -f
 
 
 ## Command Example
+
+** /due **
 <img width="1109" height="645" alt="image" src="https://github.com/user-attachments/assets/31c8bd4f-4ebb-43d3-945f-e9920e577758" />
 
+** /checknow **
 <img width="1105" height="132" alt="image" src="https://github.com/user-attachments/assets/d43c4934-5668-4b1f-8034-22b17bcec8f5" />
 
+** /recent **
 <img width="1046" height="822" alt="image" src="https://github.com/user-attachments/assets/54af1d2d-ca6b-45cf-aa91-f95be0d291af" />
 
 
