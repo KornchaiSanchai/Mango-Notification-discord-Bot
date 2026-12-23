@@ -1,0 +1,11 @@
+[project]
+name = "cmu-mango-discord-bot"
+version = "1.0.0"
+description = "Discord bot that relays CMU Mango Canvas notifications and deadlines"
+requires-python = ">=3.12"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-q"
+
